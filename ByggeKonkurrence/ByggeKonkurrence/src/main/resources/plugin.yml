@@ -1,0 +1,19 @@
+name: ByggeKonkurrence
+version: '${project.version}'
+main: dk.byg.ByggePlugin
+api-version: '1.21'
+description: Byggekonkurrence med automatiske plots, bossbar-timer og emne.
+commands:
+  byg:
+    description: Styr byggekonkurrencen
+    usage: /byg <start|stop|emne|tid|pause|resume|exclude|include|besog|hjem>
+permissions:
+  byg.admin:
+    description: Kan styre konkurrencen (start, stop, emne, tid, pause, resume, exclude, include)
+    default: op
+  byg.use:
+    description: Kan bruge /byg hjem og /byg besog
+    default: true
+  byg.bypass:
+    description: Ignorerer plot-begrænsninger (til admins der skal kunne flyve rundt)
+    default: false
